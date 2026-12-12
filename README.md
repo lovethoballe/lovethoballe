@@ -3,6 +3,7 @@
 I build reliable cloud infrastructure and teach beginners how to do the same.
 
 🧠 **Learning DevOps / SRE?** Start here → [**devops-simplified**](https://github.com/lovethoballe/devops-simplified)
+
 💼 **Hiring or need a contractor?** → [**lovethoballe.com**](https://lovethoballe.com)
 
 ### 🛠️ Stack
