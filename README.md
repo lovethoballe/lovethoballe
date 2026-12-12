@@ -8,7 +8,7 @@ I build reliable cloud infrastructure and teach beginners how to do the same.
 
 ### 🛠️ Stack
 
-`Linux` · `AWS` · `Kubernetes` · `Terraform` · `GitHub Actions` · `IAM` · `Prometheus` · `Grafana`
+`Linux` · `Kubernetes` · `AWS` · `GCP` · `Azure` · `Terraform` · `Prometheus` · `Grafana` · `IAM`
 
 ### 📚 What I share
 
